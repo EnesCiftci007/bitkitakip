@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bitki Formu - Bitki Takip</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="ust-menu">
+        <div class="kapsayici ust-menu-ic">
+            <a href="/" class="logo">Bitki Takip</a>
+            <nav class="menu-linkler">
+                <a href="/">Bitkilerim</a>
+                <a href="/form.html" class="buton buton-acik">Yeni Bitki</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="kapsayici icerik">
+        <p class="geri-link"><a href="/" id="geri-baglanti">&larr; Tüm bitkilere dön</a></p>
+        <div id="mesaj" class="mesaj gizli"></div>
+
+        <section class="kutu dar-kutu">
+            <h1 id="form-baslik">Yeni Bitki Ekle</h1>
+
+            <form id="bitki-formu" class="form-grid">
+                <div class="alan">
+                    <label for="ad">Bitki Adı</label>
+                    <input type="text" id="ad" required minlength="2" maxlength="80">
+                </div>
+
+                <div class="alan">
+                    <label for="tur">Bitki Türü</label>
+                    <input type="text" id="tur" required maxlength="80">
+                </div>
+
+                <div class="alan">
+                    <label for="kategori">Kategori</label>
+                    <select id="kategori">
+                        <option value="IcMekan">İç Mekan</option>
+                        <option value="Sukulent">Sukulent / Kaktüs</option>
+                        <option value="Cicekli">Çiçekli</option>
+                        <option value="Aromatik">Aromatik / Baharat</option>
+                        <option value="Sebze">Sebze / Meyve</option>
+                        <option value="Diger">Diğer</option>
+                    </select>
+                </div>
+
+                <div class="alan">
+                    <label for="konum">Konum</label>
+                    <input type="text" id="konum" required maxlength="60">
+                </div>
+
+                <div class="alan">
+                    <label for="sulama-araligi">Sulama Aralığı (Gün)</label>
+                    <input type="number" id="sulama-araligi" min="1" max="180" value="7" required>
+                </div>
+
+                <div class="alan">
+                    <label for="isik">Işık İhtiyacı</label>
+                    <select id="isik">
+                        <option value="Dusuk">Düşük Işık</option>
+                        <option value="Orta" selected>Dolaylı / Orta Işık</option>
+                        <option value="Yuksek">Bol Aydınlık</option>
+                        <option value="DogrudanGunes">Doğrudan Güneş</option>
+                    </select>
+                </div>
+
+                <div class="alan tam-genislik">
+                    <label for="son-sulama">Son Sulama Tarihi</label>
+                    <input type="date" id="son-sulama" required>
+                </div>
+
+                <div class="alan tam-genislik">
+                    <label for="notlar">Bakım Notları</label>
+                    <textarea id="notlar" rows="3" maxlength="500"></textarea>
+                </div>
+
+                <div class="form-aksiyon tam-genislik">
+                    <a href="/" id="iptal-link" class="buton">İptal</a>
+                    <button type="submit" class="buton buton-ana" id="kaydet-buton">Bitkiyi Kaydet</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="alt-bilgi">
+        <div class="kapsayici">Bitki Takip Sistemi</div>
+    </footer>
+
+    <script src="/js/app.js"></script>
+    <script>
+        sayfaFormBaslat();
+    </script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BitkiTakip.Tests/BitkiTakip.Tests.csproj" />
+  <Project Path="BitkiTakip/BitkiTakip.csproj" />
+</Solution>

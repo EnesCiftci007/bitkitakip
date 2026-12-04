@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bitki Takip</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="ust-menu">
+        <div class="kapsayici ust-menu-ic">
+            <a href="/" class="logo">Bitki Takip</a>
+            <nav class="menu-linkler">
+                <a href="/">Bitkilerim</a>
+                <a href="/form.html" class="buton buton-acik">Yeni Bitki</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="kapsayici icerik">
+        <div id="mesaj" class="mesaj gizli"></div>
+
+        <section class="baslik-satir">
+            <h1>Bitkilerim</h1>
+            <a href="/form.html" class="buton buton-ana">Yeni Bitki Ekle</a>
+        </section>
+
+        <section class="ozet-serit" id="ozet-serit">
+            <div class="ozet-kutu">
+                <span class="etiket">Toplam</span>
+                <strong id="ozet-toplam">0</strong>
+            </div>
+            <div class="ozet-kutu">
+                <span class="etiket">Geciken</span>
+                <strong id="ozet-geciken">0</strong>
+            </div>
+            <div class="ozet-kutu">
+                <span class="etiket">Bugün Sulanacak</span>
+                <strong id="ozet-bugun">0</strong>
+            </div>
+            <div class="ozet-kutu">
+                <span class="etiket">Düzenli</span>
+                <strong id="ozet-duzenli">0</strong>
+            </div>
+        </section>
+
+        <section class="kutu filtre-alani">
+            <form id="filtre-formu" class="filtre-grid">
+                <div class="alan">
+                    <label for="arama">Ara</label>
+                    <input type="text" id="arama">
+                </div>
+                <div class="alan">
+                    <label for="konum">Konum</label>
+                    <select id="konum">
+                        <option value="">Tüm Konumlar</option>
+                    </select>
+                </div>
+                <div class="alan">
+                    <label for="durum">Sulama Durumu</label>
+                    <select id="durum">
+                        <option value="">Tümü</option>
+                        <option value="Gecikti">Sulama Gecikti</option>
+                        <option value="Bugun">Bugün Sulanmalı</option>
+                        <option value="Yaklasan">Yarın Sulanacak</option>
+                        <option value="Iyi">Sağlıklı</option>
+                    </select>
+                </div>
+                <div class="filtre-butonlar">
+                    <button type="submit" class="buton buton-ana">Filtrele</button>
+                    <button type="button" id="filtre-temizle" class="buton">Sıfırla</button>
+                </div>
+            </form>
+        </section>
+
+        <section id="bitki-listesi" class="kart-grid"></section>
+    </main>
+
+    <footer class="alt-bilgi">
+        <div class="kapsayici">Bitki Takip Sistemi</div>
+    </footer>
+
+    <script src="/js/app.js"></script>
+    <script>
+        sayfaListeBaslat();
+    </script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bitki Detay - Bitki Takip</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="ust-menu">
+        <div class="kapsayici ust-menu-ic">
+            <a href="/" class="logo">Bitki Takip</a>
+            <nav class="menu-linkler">
+                <a href="/">Bitkilerim</a>
+                <a href="/form.html" class="buton buton-acik">Yeni Bitki</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="kapsayici icerik">
+        <p class="geri-link"><a href="/">&larr; Tüm bitkilere dön</a></p>
+        <div id="mesaj" class="mesaj gizli"></div>
+
+        <div class="detay-grid">
+            <div>
+                <section class="kutu" id="bitki-detay-kutusu">
+                    <p>Yükleniyor...</p>
+                </section>
+
+                <section class="kutu ust-bosluk">
+                    <h2>Bakım Geçmişi</h2>
+                    <ul id="bakim-gecmisi" class="bakim-listesi"></ul>
+                </section>
+            </div>
+
+            <aside class="kutu">
+                <h2>Bakım Kaydı Ekle</h2>
+                <form id="bakim-formu" class="form-dikey">
+                    <div class="alan">
+                        <label for="bakim-tip">Bakım Türü</label>
+                        <select id="bakim-tip">
+                            <option value="Sulama">Sulama</option>
+                            <option value="Gubreleme">Gübreleme</option>
+                            <option value="Budama">Budama</option>
+                            <option value="SaksiDegisimi">Saksı Değişimi</option>
+                            <option value="Ilaclama">İlaçlama</option>
+                        </select>
+                    </div>
+                    <div class="alan">
+                        <label for="bakim-tarih">Tarih</label>
+                        <input type="date" id="bakim-tarih" required>
+                    </div>
+                    <div class="alan">
+                        <label for="bakim-aciklama">Açıklama</label>
+                        <textarea id="bakim-aciklama" rows="3" maxlength="250"></textarea>
+                    </div>
+                    <button type="submit" class="buton buton-ana">Kaydı Ekle</button>
+                </form>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="alt-bilgi">
+        <div class="kapsayici">Bitki Takip Sistemi</div>
+    </footer>
+
+    <script src="/js/app.js"></script>
+    <script>
+        sayfaDetayBaslat();
+    </script>
+</body>
+</html>
